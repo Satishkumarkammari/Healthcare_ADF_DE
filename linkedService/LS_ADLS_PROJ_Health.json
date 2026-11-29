@@ -1,0 +1,10 @@
+{
+	"name": "LS_ADLS_PROJ_Health",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://healthcareprojadls.dfs.core.windows.net/"
+		}
+	}
+}
